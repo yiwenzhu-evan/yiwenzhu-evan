@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" role="img" aria-label="Yiwen Zhu (Evan) — Reinforcement Learning &amp; AI Researcher">
+  <defs>
+    <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAFBFD"/>
+      <stop offset="60%" stop-color="#F3F6FA"/>
+      <stop offset="100%" stop-color="#EBF1F8"/>
+    </linearGradient>
+    <linearGradient id="accentLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="60%" stop-color="#2B5B84"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <pattern id="gridLight" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="209" rx="14" fill="url(#bgLight)" stroke="#D8E1EC" stroke-width="1"/>
+  <rect x="1" y="1" width="898" height="208" rx="13.5" fill="url(#gridLight)"/>
+
+  <!-- Subtle policy/reward manifold contour curves on the right -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 560 198 C 625 145, 675 68, 760 58 C 820 51, 860 72, 898 46" stroke="#1E3A5F" stroke-width="1.6" stroke-opacity="0.20"/>
+    <path d="M 595 204 C 655 152, 705 88, 785 82 C 838 78, 868 96, 898 74" stroke="#0F766E" stroke-width="1.4" stroke-opacity="0.24"/>
+    <path d="M 632 208 C 690 162, 738 112, 812 108 C 855 106, 878 122, 898 104" stroke="#2B5B84" stroke-width="1.2" stroke-opacity="0.18"/>
+    <ellipse cx="772" cy="96" rx="88" ry="44" transform="rotate(-14 772 96)" stroke="#1E3A5F" stroke-width="1" stroke-dasharray="3 5" stroke-opacity="0.22"/>
+    <ellipse cx="772" cy="96" rx="52" ry="25" transform="rotate(-14 772 96)" stroke="#0F766E" stroke-width="1.1" stroke-opacity="0.28"/>
+    <circle cx="772" cy="96" r="4.5" fill="#0F766E" fill-opacity="0.72"/>
+    <circle cx="718" cy="116" r="3" fill="#1E3A5F" fill-opacity="0.45"/>
+    <circle cx="826" cy="74" r="3" fill="#2B5B84" fill-opacity="0.45"/>
+  </g>
+
+  <!-- Left vertical accent bar -->
+  <rect x="44" y="42" width="4" height="126" rx="2" fill="url(#accentLight)"/>
+
+  <!-- Typography -->
+  <text x="66" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#0F172A" letter-spacing="-0.6">Yiwen Zhu<tspan dx="12" font-size="21" font-weight="400" fill="#64748B" letter-spacing="0">(Evan)</tspan></text>
+
+  <text x="66" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E3A5F" letter-spacing="0.2">Reinforcement Learning &amp; AI Researcher</text>
+
+  <text x="66" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#475569">Ph.D., Zhejiang University (ZJU)  ·  Former Visiting Ph.D., Nanyang Technological University (NTU)</text>
+
+  <!-- Subtle keyword pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500">
+    <rect x="66" y="158" width="136" height="22" rx="11" fill="#E2E8F0" fill-opacity="0.75"/>
+    <text x="134" y="172.5" text-anchor="middle" fill="#1E293B">Preference-Based RL</text>
+
+    <rect x="210" y="158" width="114" height="22" rx="11" fill="#E2E8F0" fill-opacity="0.75"/>
+    <text x="267" y="172.5" text-anchor="middle" fill="#1E293B">Reward Modeling</text>
+
+    <rect x="332" y="158" width="134" height="22" rx="11" fill="#E2E8F0" fill-opacity="0.75"/>
+    <text x="399" y="172.5" text-anchor="middle" fill="#1E293B">Policy Optimization</text>
+
+    <rect x="474" y="158" width="102" height="22" rx="11" fill="#CCFBF1" fill-opacity="0.85"/>
+    <text x="525" y="172.5" text-anchor="middle" fill="#115E59">NeurIPS · IJCAI</text>
+  </g>
+</svg>
