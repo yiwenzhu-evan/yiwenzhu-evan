@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" role="img" aria-label="Yiwen Zhu (Evan) — Reinforcement Learning &amp; AI Researcher">
+  <defs>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#132232"/>
+    </linearGradient>
+    <linearGradient id="accentDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="60%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <pattern id="gridDark" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#30363D" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="209" rx="14" fill="url(#bgDark)" stroke="#30363D" stroke-width="1"/>
+  <rect x="1" y="1" width="898" height="208" rx="13.5" fill="url(#gridDark)"/>
+
+  <!-- Subtle policy/reward manifold contour curves on the right -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 560 198 C 625 145, 675 68, 760 58 C 820 51, 860 72, 898 46" stroke="#60A5FA" stroke-width="1.6" stroke-opacity="0.24"/>
+    <path d="M 595 204 C 655 152, 705 88, 785 82 C 838 78, 868 96, 898 74" stroke="#2DD4BF" stroke-width="1.4" stroke-opacity="0.28"/>
+    <path d="M 632 208 C 690 162, 738 112, 812 108 C 855 106, 878 122, 898 104" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.20"/>
+    <ellipse cx="772" cy="96" rx="88" ry="44" transform="rotate(-14 772 96)" stroke="#60A5FA" stroke-width="1" stroke-dasharray="3 5" stroke-opacity="0.25"/>
+    <ellipse cx="772" cy="96" rx="52" ry="25" transform="rotate(-14 772 96)" stroke="#2DD4BF" stroke-width="1.1" stroke-opacity="0.34"/>
+    <circle cx="772" cy="96" r="4.5" fill="#2DD4BF" fill-opacity="0.85"/>
+    <circle cx="718" cy="116" r="3" fill="#60A5FA" fill-opacity="0.55"/>
+    <circle cx="826" cy="74" r="3" fill="#38BDF8" fill-opacity="0.55"/>
+  </g>
+
+  <!-- Left vertical accent bar -->
+  <rect x="44" y="42" width="4" height="126" rx="2" fill="url(#accentDark)"/>
+
+  <!-- Typography -->
+  <text x="66" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#F0F6FC" letter-spacing="-0.6">Yiwen Zhu<tspan dx="12" font-size="21" font-weight="400" fill="#8B949E" letter-spacing="0">(Evan)</tspan></text>
+
+  <text x="66" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#79C0FF" letter-spacing="0.2">Reinforcement Learning &amp; AI Researcher</text>
+
+  <text x="66" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#9CA3AF">Ph.D., Zhejiang University (ZJU)  ·  Former Visiting Ph.D., Nanyang Technological University (NTU)</text>
+
+  <!-- Subtle keyword pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500">
+    <rect x="66" y="158" width="136" height="22" rx="11" fill="#1F2937" stroke="#374151" stroke-width="0.8"/>
+    <text x="134" y="172.5" text-anchor="middle" fill="#E5E7EB">Preference-Based RL</text>
+
+    <rect x="210" y="158" width="114" height="22" rx="11" fill="#1F2937" stroke="#374151" stroke-width="0.8"/>
+    <text x="267" y="172.5" text-anchor="middle" fill="#E5E7EB">Reward Modeling</text>
+
+    <rect x="332" y="158" width="134" height="22" rx="11" fill="#1F2937" stroke="#374151" stroke-width="0.8"/>
+    <text x="399" y="172.5" text-anchor="middle" fill="#E5E7EB">Policy Optimization</text>
+
+    <rect x="474" y="158" width="102" height="22" rx="11" fill="#134E4A" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="525" y="172.5" text-anchor="middle" fill="#99F6E4">NeurIPS · IJCAI</text>
+  </g>
+</svg>
