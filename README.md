@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-    <img alt="Yiwen Zhu (Evan) — Reinforcement Learning & AI Researcher" src="./assets/header-light.svg" width="100%" />
+    <img alt="Yiwen Zhu (Evan) — Reinforcement Learning · Preference-Based RL / RLHF · Embodied Decision-Making" src="./assets/header-light.svg" width="100%" />
   </picture>
 </p>
 
@@ -14,7 +14,62 @@
 
 ---
 
-### Research Interests
+## Research Spotlight
+
+### 1. PPE — Proximal Policy Exploration for Preference-Based RL (`NeurIPS 2025`)
+
+**Improving Reward Models with Proximal Policy Exploration for Preference-Based Reinforcement Learning**  
+**Yiwen Zhu**, Jinyi Liu, Pengjie Gu, Yifu Yuan, Zhenxing Ge, Wenya Wei, Zhou Fang, Yujing Hu, Bo An
+
+![NeurIPS 2025](https://img.shields.io/badge/NeurIPS_2025-Poster-1F4E79?style=flat-square)
+[![Paper](https://img.shields.io/badge/Paper-OpenReview-8C1B13?style=flat-square)](https://openreview.net/forum?id=9KIvyH3L7c)
+[![Code](https://img.shields.io/badge/Code-PPE-24292F?style=flat-square&logo=github)](https://github.com/yiwenzhu-evan/PPE)
+[![Demos](https://img.shields.io/badge/Demos-Human_Feedback-0F766E?style=flat-square)](https://github.com/yiwenzhu-evan/Demos)
+
+<p align="center">
+  <img src="./assets/ppe-cyber-jojo-ultimate.gif" alt="PPE Visual Explainer: 4-part animation showing standard PbRL hitting an OOD failure wall, Proximal-Policy Extension exploring beyond RM DATA, Mixture Distribution Query sending unseen clips to the human A vs B screen, and expanding the reliable reward model boundary to clear the hurdle" width="100%" />
+</p>
+
+> **Don't waste human clicks on moves the robot already knows.**
+
+- **Explore the Unseen (*Proximal-Policy Extension*)** — Push the agent just beyond the current `RM DATA` boundary to uncover unseen near-policy behaviors instead of repeating stale trajectories.
+- **Prioritize the Unseen (*Mixture Distribution Query*)** — Surface those outside-`RM DATA` behavior clips into the human `A vs B` screen so every preference click actively expands the reward model's reliable boundary — boosting reward accuracy and feedback efficiency on DMControl and MetaWorld.
+
+<details>
+  <summary><b>Watch Real MuJoCo Human-Feedback Comparisons (PPE vs QPA)</b></summary>
+
+  <br />
+  <p align="center">
+    <img src="./assets/ppe-demo.gif" alt="Real MuJoCo human-feedback comparisons of PPE vs QPA" width="100%" />
+  </p>
+</details>
+
+---
+
+### 2. vMFER — Von Mises-Fisher Experience Resampling (`IJCAI 2024`)
+
+**vMFER: Von Mises-Fisher Experience Resampling Based on Uncertainty of Gradient Directions for Policy Improvement**  
+**Yiwen Zhu**, Jinyi Liu, Wenya Wei, Qianyi Fu, Yujing Hu, Zhou Fang, Bo An, Jianye Hao, Tangjie Lv, Changjie Fan
+
+![IJCAI 2024](https://img.shields.io/badge/IJCAI_2024-Main_Track-1F4E79?style=flat-square)
+[![Paper](https://img.shields.io/badge/Paper-IJCAI-005A9C?style=flat-square)](https://www.ijcai.org/proceedings/2024/633)
+[![arXiv](https://img.shields.io/badge/arXiv-2405.08638-B31B1B?style=flat-square)](https://arxiv.org/abs/2405.08638)
+[![Code](https://img.shields.io/badge/Code-vMFER-24292F?style=flat-square&logo=github)](https://github.com/yiwenzhu-evan/VMFER)
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/vmfer-spotlight-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/vmfer-spotlight-light.svg" />
+    <img alt="vMFER (IJCAI 2024): Von Mises-Fisher Experience Resampling visual explainer" src="./assets/vmfer-spotlight-light.svg" width="100%" />
+  </picture>
+</p>
+
+- **Directional Uncertainty on the Unit Sphere** — Projects ensemble critic gradients onto the hypersphere and fits a Von Mises-Fisher distribution whose concentration parameter κ directly measures angular agreement across critics.
+- **Reliability-Weighted Resampling** — Up-weights replay transitions with strongly aligned gradient directions while down-weighting conflicting updates, stabilizing and accelerating policy improvement on continuous control benchmarks.
+
+---
+
+## Research Interests
 
 I study **Reinforcement Learning** and **Decision-Making under Uncertainty**, focusing on making reward learning and policy optimization more reliable, sample-efficient, and resilient under distribution shift:
 
@@ -24,27 +79,7 @@ I study **Reinforcement Learning** and **Decision-Making under Uncertainty**, fo
 
 ---
 
-### Selected Publications
-
-> **Improving Reward Models with Proximal Policy Exploration for Preference-Based Reinforcement Learning**  
-> **Yiwen Zhu**, Jinyi Liu, Pengjie Gu, Yifu Yuan, Zhenxing Ge, Wenya Wei, Zhou Fang, Yujing Hu, Bo An  
-> ![NeurIPS 2025](https://img.shields.io/badge/NeurIPS_2025-Poster-1F4E79?style=flat-square)
-> [![Paper](https://img.shields.io/badge/Paper-OpenReview-8C1B13?style=flat-square)](https://openreview.net/forum?id=9KIvyH3L7c)
-> [![Code](https://img.shields.io/badge/Code-PPE-24292F?style=flat-square&logo=github)](https://github.com/yiwenzhu-evan/PPE)
-> [![Demos](https://img.shields.io/badge/Demos-Human_Feedback-0F766E?style=flat-square)](https://github.com/yiwenzhu-evan/Demos)  
-> *Addresses preference-buffer distributional mismatch in PbRL via proximal-policy extension and mixture distribution querying, improving reward accuracy and feedback efficiency on DMControl and MetaWorld.*
-
-> **vMFER: Von Mises-Fisher Experience Resampling Based on Uncertainty of Gradient Directions for Policy Improvement**  
-> **Yiwen Zhu**, Jinyi Liu, Wenya Wei, Qianyi Fu, Yujing Hu, Zhou Fang, Bo An, Jianye Hao, Tangjie Lv, Changjie Fan  
-> ![IJCAI 2024](https://img.shields.io/badge/IJCAI_2024-Main_Track-1F4E79?style=flat-square)
-> [![Paper](https://img.shields.io/badge/Paper-IJCAI-005A9C?style=flat-square)](https://www.ijcai.org/proceedings/2024/633)
-> [![arXiv](https://img.shields.io/badge/arXiv-2405.08638-B31B1B?style=flat-square)](https://arxiv.org/abs/2405.08638)
-> [![Code](https://img.shields.io/badge/Code-vMFER-24292F?style=flat-square&logo=github)](https://github.com/yiwenzhu-evan/VMFER)  
-> *Quantifies critic gradient disagreement on the hypersphere via the Von Mises-Fisher distribution to resample reliable transitions and stabilize policy improvement.*
-
----
-
-### Open-Source Highlights
+## Open-Source Highlights
 
 | Repository | Venue / Scope | Overview |
 | :--- | :---: | :--- |

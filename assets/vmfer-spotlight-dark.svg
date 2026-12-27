@@ -1,0 +1,280 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-label="vMFER (IJCAI 2024): Von Mises-Fisher Experience Resampling 3-stage visual explainer">
+  <defs>
+    <linearGradient id="vmBgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111D30"/>
+    </linearGradient>
+
+    <radialGradient id="sphereDark" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="65%" stop-color="#111C2E"/>
+      <stop offset="100%" stop-color="#0B1220"/>
+    </radialGradient>
+
+    <linearGradient id="coneGradDark" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.52"/>
+    </linearGradient>
+
+    <linearGradient id="curveGradDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+
+    <linearGradient id="areaGradDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <marker id="arrowRoseD" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#FB7185"/>
+    </marker>
+
+    <marker id="arrowTealD" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#38BDF8"/>
+    </marker>
+
+    <marker id="arrowMeanD" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2DD4BF"/>
+    </marker>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .conflict-pulse {
+      animation: conflictPulse 3.4s ease-in-out infinite;
+    }
+    .aligned-pulse {
+      animation: alignedPulse 3.0s ease-in-out infinite;
+    }
+    .cone-breathe {
+      animation: coneBreathe 3.2s ease-in-out infinite;
+    }
+    .bar-hi {
+      animation: barGlow 2.8s ease-in-out infinite;
+    }
+    .bar-hi-delay {
+      animation: barGlow 2.8s ease-in-out 0.9s infinite;
+    }
+    .curve-flow {
+      stroke-dasharray: 46 210;
+      animation: curveFlow 3.2s linear infinite;
+    }
+    .flow-chevron-1 {
+      animation: chevronPulse 2.2s ease-in-out infinite;
+    }
+    .flow-chevron-2 {
+      animation: chevronPulse 2.2s ease-in-out 0.55s infinite;
+    }
+
+    @keyframes conflictPulse {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 0.98; }
+    }
+    @keyframes alignedPulse {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    @keyframes coneBreathe {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+    @keyframes barGlow {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    @keyframes curveFlow {
+      from { stroke-dashoffset: 256; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes chevronPulse {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <!-- Outer card -->
+  <rect x="0.75" y="0.75" width="958.5" height="338.5" rx="16" fill="url(#vmBgDark)" stroke="#263244" stroke-width="1.2"/>
+
+  <!-- Top Header -->
+  <rect x="24" y="19" width="64" height="22" rx="11" fill="#251A47" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="56" y="33.5" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#DDD6FE">vMFER</text>
+
+  <text x="98" y="35.5" class="sans" font-size="16.5" font-weight="700" fill="#F0F6FC" letter-spacing="-0.2">Von Mises-Fisher Experience Resampling</text>
+  <text x="24" y="56.5" class="sans" font-size="11.5" font-weight="400" fill="#94A3B8">Quantifying directional agreement among ensemble critic gradients to prioritize reliable replay transitions</text>
+
+  <rect x="846" y="19" width="90" height="24" rx="12" fill="#0C2D48" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="891" y="34.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#BAE6FD">IJCAI 2024</text>
+
+  <!-- ==================== PANEL 1: ENSEMBLE CRITIC GRADIENTS ==================== -->
+  <g>
+    <rect x="24" y="74" width="282" height="242" rx="12" fill="#111827" stroke="#243043" stroke-width="1.1"/>
+    <rect x="38" y="87" width="24" height="18" rx="5" fill="#0C2D48"/>
+    <text x="50" y="99.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#38BDF8">01</text>
+    <text x="70" y="100.5" class="sans" font-size="12.5" font-weight="700" fill="#F0F6FC">Ensemble Critic Gradients</text>
+
+    <!-- Sub-box Left: Conflicting -->
+    <rect x="38" y="116" width="121" height="142" rx="9" fill="#1C121B" stroke="#4C1D2E" stroke-width="1"/>
+    <circle cx="98" cy="176" r="39" fill="none" stroke="#FB7185" stroke-width="0.9" stroke-dasharray="3 3" stroke-opacity="0.4"/>
+    <g stroke="#FB7185" stroke-width="1.9" stroke-linecap="round" class="conflict-pulse">
+      <line x1="98" y1="176" x2="67" y2="147" marker-end="url(#arrowRoseD)"/>
+      <line x1="98" y1="176" x2="132" y2="152" marker-end="url(#arrowRoseD)"/>
+      <line x1="98" y1="176" x2="136" y2="191" marker-end="url(#arrowRoseD)"/>
+      <line x1="98" y1="176" x2="82" y2="213" marker-end="url(#arrowRoseD)"/>
+      <line x1="98" y1="176" x2="61" y2="184" marker-end="url(#arrowRoseD)"/>
+    </g>
+    <circle cx="98" cy="176" r="4" fill="#FB7185"/>
+    <text x="98.5" y="246" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#FDA4AF">Conflicting</text>
+
+    <!-- Sub-box Right: Aligned -->
+    <rect x="171" y="116" width="121" height="142" rx="9" fill="#0D1E2E" stroke="#1E3A5F" stroke-width="1"/>
+    <circle cx="231" cy="176" r="39" fill="none" stroke="#38BDF8" stroke-width="0.9" stroke-dasharray="3 3" stroke-opacity="0.4"/>
+    <path d="M 231 176 L 249 141 A 39 39 0 0 1 268 164 Z" fill="#38BDF8" fill-opacity="0.16"/>
+    <g stroke="#38BDF8" stroke-width="1.9" stroke-linecap="round" class="aligned-pulse">
+      <line x1="231" y1="176" x2="250" y2="142" marker-end="url(#arrowTealD)"/>
+      <line x1="231" y1="176" x2="256" y2="146" marker-end="url(#arrowTealD)"/>
+      <line x1="231" y1="176" x2="261" y2="152" marker-end="url(#arrowTealD)"/>
+      <line x1="231" y1="176" x2="265" y2="159" marker-end="url(#arrowTealD)"/>
+      <line x1="231" y1="176" x2="267" y2="167" marker-end="url(#arrowTealD)"/>
+    </g>
+    <circle cx="231" cy="176" r="4" fill="#38BDF8"/>
+    <text x="231.5" y="246" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#7DD3FC">Aligned</text>
+
+    <!-- Panel 1 Caption -->
+    <text x="165" y="282" text-anchor="middle" class="sans" font-size="11" fill="#94A3B8">Ensemble critics propose updates —</text>
+    <text x="165" y="298" text-anchor="middle" class="sans" font-size="11" fill="#94A3B8">noisy states scatter; reliable ones align</text>
+  </g>
+
+  <!-- Connector 1 -> 2 -->
+  <g fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 314 185 L 321 192 L 314 199" class="flow-chevron-1"/>
+    <path d="M 323 185 L 330 192 L 323 199" class="flow-chevron-2"/>
+  </g>
+
+  <!-- ==================== PANEL 2: vMF CONCENTRATION ON UNIT SPHERE ==================== -->
+  <g>
+    <rect x="339" y="74" width="282" height="242" rx="12" fill="#111827" stroke="#243043" stroke-width="1.1"/>
+    <rect x="353" y="87" width="24" height="18" rx="5" fill="#251A47"/>
+    <text x="365" y="99.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#C4B5FD">02</text>
+    <text x="385" y="100.5" class="sans" font-size="12.5" font-weight="700" fill="#F0F6FC">vMF Sphere Concentration</text>
+
+    <!-- Inner diagram card -->
+    <rect x="353" y="116" width="254" height="142" rx="9" fill="#0B1220" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Unit Sphere centered at (438, 185), r=50 -->
+    <circle cx="438" cy="185" r="50" fill="url(#sphereDark)" stroke="#475569" stroke-width="1.2"/>
+    <ellipse cx="438" cy="185" rx="50" ry="15" fill="none" stroke="#475569" stroke-width="0.9" stroke-dasharray="3 3" stroke-opacity="0.7"/>
+    <ellipse cx="438" cy="185" rx="19" ry="50" fill="none" stroke="#475569" stroke-width="0.9" stroke-dasharray="3 3" stroke-opacity="0.55"/>
+
+    <!-- Glowing vMF Focus Cone -->
+    <g class="cone-breathe">
+      <path d="M 438 185 L 463 142 A 50 50 0 0 1 484 166 Z" fill="url(#coneGradDark)"/>
+      <ellipse cx="475" cy="153" rx="14" ry="7" transform="rotate(42 475 153)" fill="#2DD4BF" fill-opacity="0.28" stroke="#2DD4BF" stroke-width="1.1"/>
+    </g>
+
+    <!-- Unit-normalized gradient vectors inside cone -->
+    <g stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.9">
+      <line x1="438" y1="185" x2="467" y2="146"/>
+      <line x1="438" y1="185" x2="480" y2="159"/>
+      <line x1="438" y1="185" x2="473" y2="149"/>
+    </g>
+    <!-- Primary mean direction vector -->
+    <line x1="438" y1="185" x2="477" y2="152" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrowMeanD)"/>
+
+    <!-- Surface dots -->
+    <circle cx="467" cy="146" r="2.8" fill="#38BDF8"/>
+    <circle cx="473" cy="149" r="2.8" fill="#2DD4BF"/>
+    <circle cx="480" cy="159" r="2.8" fill="#38BDF8"/>
+    <circle cx="438" cy="185" r="3.2" fill="#E2E8F0"/>
+
+    <!-- Faint conflicting outlier on opposite rim -->
+    <line x1="438" y1="185" x2="404" y2="211" stroke="#FB7185" stroke-width="1" stroke-dasharray="2 3" stroke-opacity="0.5"/>
+    <circle cx="404" cy="211" r="2.6" fill="#FB7185" fill-opacity="0.6"/>
+
+    <!-- Unit Sphere micro label -->
+    <text x="364" y="249" class="mono" font-size="9.5" font-weight="500" fill="#64748B">Unit Sphere</text>
+
+    <!-- Right callout legend inside Panel 2 -->
+    <rect x="508" y="132" width="88" height="24" rx="12" fill="#0F2D2B" stroke="#2DD4BF" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="552" y="147.5" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#5EEAD4">High κ</text>
+    <text x="552" y="170" text-anchor="middle" class="sans" font-size="10" font-weight="500" fill="#99F6E4">Tight focus cone</text>
+
+    <line x1="518" y1="184" x2="586" y2="184" stroke="#1E293B" stroke-width="1"/>
+
+    <rect x="508" y="196" width="88" height="24" rx="12" fill="#2D121D" stroke="#FB7185" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="552" y="211.5" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FDA4AF">Low κ</text>
+    <text x="552" y="234" text-anchor="middle" class="sans" font-size="10" font-weight="500" fill="#FECDD3">Wide disagreement</text>
+
+    <!-- Panel 2 Caption -->
+    <text x="480" y="282" text-anchor="middle" class="sans" font-size="11" fill="#94A3B8">Maps directions onto the unit sphere;</text>
+    <text x="480" y="298" text-anchor="middle" class="sans" font-size="11" fill="#94A3B8">concentration κ gauges consensus</text>
+  </g>
+
+  <!-- Connector 2 -> 3 -->
+  <g fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 629 185 L 636 192 L 629 199" class="flow-chevron-1"/>
+    <path d="M 638 185 L 645 192 L 638 199" class="flow-chevron-2"/>
+  </g>
+
+  <!-- ==================== PANEL 3: RELIABILITY-WEIGHTED RESAMPLING ==================== -->
+  <g>
+    <rect x="654" y="74" width="282" height="242" rx="12" fill="#111827" stroke="#243043" stroke-width="1.1"/>
+    <rect x="668" y="87" width="24" height="18" rx="5" fill="#0F2D2B"/>
+    <text x="680" y="99.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#2DD4BF">03</text>
+    <text x="700" y="100.5" class="sans" font-size="12.5" font-weight="700" fill="#F0F6FC">Reliability Resampling</text>
+
+    <!-- Top strip: Priority Weights -->
+    <rect x="668" y="116" width="254" height="44" rx="8" fill="#0B1220" stroke="#1E293B" stroke-width="1"/>
+    <text x="678" y="141.5" class="mono" font-size="9.5" font-weight="600" fill="#64748B">WEIGHTS</text>
+
+    <!-- Sample priority bars (baseline y=152) -->
+    <g>
+      <rect x="738" y="125" width="12" height="27" rx="3" fill="#38BDF8" class="bar-hi"/>
+      <rect x="757" y="143" width="12" height="9" rx="3" fill="#FB7185" fill-opacity="0.65"/>
+      <rect x="776" y="128" width="12" height="24" rx="3" fill="#2DD4BF" class="bar-hi-delay"/>
+      <rect x="795" y="123" width="12" height="29" rx="3" fill="#38BDF8" class="bar-hi"/>
+      <rect x="814" y="144" width="12" height="8" rx="3" fill="#FB7185" fill-opacity="0.65"/>
+      <rect x="833" y="127" width="12" height="25" rx="3" fill="#2DD4BF" class="bar-hi-delay"/>
+      <rect x="852" y="142" width="12" height="10" rx="3" fill="#FB7185" fill-opacity="0.65"/>
+      <rect x="871" y="124" width="12" height="28" rx="3" fill="#38BDF8" class="bar-hi"/>
+      <rect x="890" y="129" width="12" height="23" rx="3" fill="#2DD4BF" class="bar-hi-delay"/>
+    </g>
+
+    <!-- Bottom chart: Policy Improvement Curve -->
+    <rect x="668" y="168" width="254" height="90" rx="8" fill="#0B1220" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Subtle grid & axes -->
+    <line x1="686" y1="196" x2="910" y2="196" stroke="#1E293B" stroke-width="0.9"/>
+    <line x1="686" y1="220" x2="910" y2="220" stroke="#1E293B" stroke-width="0.9"/>
+    <path d="M 686 176 L 686 244 L 910 244" fill="none" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
+
+    <text x="694" y="185" class="mono" font-size="9" font-weight="600" fill="#64748B">Return</text>
+
+    <!-- Baseline Uniform curve -->
+    <path d="M 690 240 C 730 234, 764 238, 802 228 C 840 218, 872 224, 906 214" fill="none" stroke="#64748B" stroke-width="1.6" stroke-dasharray="4 3" stroke-linecap="round"/>
+
+    <!-- Area under vMFER curve -->
+    <path d="M 690 240 C 730 225, 766 205, 808 192 C 846 182, 876 179, 906 177 L 906 244 L 690 244 Z" fill="url(#areaGradDark)"/>
+
+    <!-- vMFER smooth rising curve + animated signal highlight -->
+    <path d="M 690 240 C 730 225, 766 205, 808 192 C 846 182, 876 179, 906 177" fill="none" stroke="url(#curveGradDark)" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M 690 240 C 730 225, 766 205, 808 192 C 846 182, 876 179, 906 177" fill="none" stroke="#BAE6FD" stroke-width="3" stroke-linecap="round" class="curve-flow"/>
+
+    <circle cx="906" cy="177" r="4" fill="#2DD4BF"/>
+    <circle cx="906" cy="177" r="8" fill="#2DD4BF" fill-opacity="0.22" class="aligned-pulse"/>
+
+    <!-- Non-overlapping curve labels -->
+    <text x="768" y="187" class="mono" font-size="10.5" font-weight="700" fill="#7DD3FC">vMFER</text>
+    <text x="854" y="238" class="mono" font-size="9.5" font-weight="500" fill="#64748B">Uniform</text>
+
+    <!-- Panel 3 Caption -->
+    <text x="795" y="282" text-anchor="middle" class="sans" font-size="11" fill="#94A3B8">Prioritizes aligned transitions for</text>
+    <text x="795" y="298" text-anchor="middle" class="sans" font-size="11" fill="#94A3B8">smoother, stronger policy gains</text>
+  </g>
+</svg>

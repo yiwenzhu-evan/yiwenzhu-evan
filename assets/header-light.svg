@@ -1,57 +1,216 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" role="img" aria-label="Yiwen Zhu (Evan) — Reinforcement Learning &amp; AI Researcher">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="Yiwen Zhu (Evan) — Reinforcement Learning · Preference-Based RL / RLHF · Embodied Decision-Making">
   <defs>
     <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FAFBFD"/>
-      <stop offset="60%" stop-color="#F3F6FA"/>
-      <stop offset="100%" stop-color="#EBF1F8"/>
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F7FAFE"/>
+      <stop offset="100%" stop-color="#EDF5FC"/>
     </linearGradient>
-    <linearGradient id="accentLight" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#1E3A5F"/>
-      <stop offset="60%" stop-color="#2B5B84"/>
-      <stop offset="100%" stop-color="#0F766E"/>
+
+    <radialGradient id="hubGlowLight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accentBarLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="52%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
     </linearGradient>
-    <pattern id="gridLight" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.45"/>
+
+    <linearGradient id="signalGradLight" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+
+    <linearGradient id="dividerLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.35"/>
+      <stop offset="65%" stop-color="#94A3B8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#94A3B8" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="gridLight" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#CBD5E1" stroke-width="0.65" stroke-opacity="0.45"/>
     </pattern>
+
+    <filter id="softGlowLight" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
 
-  <rect x="0.5" y="0.5" width="899" height="209" rx="14" fill="url(#bgLight)" stroke="#D8E1EC" stroke-width="1"/>
-  <rect x="1" y="1" width="898" height="208" rx="13.5" fill="url(#gridLight)"/>
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .spin-cw {
+      transform-origin: 835px 112px;
+      animation: spinCW 38s linear infinite;
+    }
+    .spin-ccw {
+      transform-origin: 835px 112px;
+      animation: spinCCW 26s linear infinite;
+    }
+    .radar-pulse {
+      transform-origin: 835px 112px;
+      animation: radarPulse 4.2s ease-out infinite;
+    }
+    .signal-flow {
+      stroke-dasharray: 64 310;
+      animation: signalFlow 3.8s linear infinite;
+    }
+    .node-pulse-a {
+      animation: nodePulse 3.2s ease-in-out infinite;
+    }
+    .node-pulse-b {
+      animation: nodePulse 3.2s ease-in-out 1.0s infinite;
+    }
+    .node-pulse-c {
+      animation: nodePulse 3.2s ease-in-out 2.0s infinite;
+    }
+    .status-blink {
+      animation: statusBlink 2.8s ease-in-out infinite;
+    }
 
-  <!-- Subtle policy/reward manifold contour curves on the right -->
-  <g fill="none" stroke-linecap="round">
-    <path d="M 560 198 C 625 145, 675 68, 760 58 C 820 51, 860 72, 898 46" stroke="#1E3A5F" stroke-width="1.6" stroke-opacity="0.20"/>
-    <path d="M 595 204 C 655 152, 705 88, 785 82 C 838 78, 868 96, 898 74" stroke="#0F766E" stroke-width="1.4" stroke-opacity="0.24"/>
-    <path d="M 632 208 C 690 162, 738 112, 812 108 C 855 106, 878 122, 898 104" stroke="#2B5B84" stroke-width="1.2" stroke-opacity="0.18"/>
-    <ellipse cx="772" cy="96" rx="88" ry="44" transform="rotate(-14 772 96)" stroke="#1E3A5F" stroke-width="1" stroke-dasharray="3 5" stroke-opacity="0.22"/>
-    <ellipse cx="772" cy="96" rx="52" ry="25" transform="rotate(-14 772 96)" stroke="#0F766E" stroke-width="1.1" stroke-opacity="0.28"/>
-    <circle cx="772" cy="96" r="4.5" fill="#0F766E" fill-opacity="0.72"/>
-    <circle cx="718" cy="116" r="3" fill="#1E3A5F" fill-opacity="0.45"/>
-    <circle cx="826" cy="74" r="3" fill="#2B5B84" fill-opacity="0.45"/>
+    @keyframes spinCW {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinCCW {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes radarPulse {
+      0% { transform: scale(0.75); opacity: 0.65; }
+      70% { transform: scale(2.05); opacity: 0.08; }
+      100% { transform: scale(2.25); opacity: 0; }
+    }
+    @keyframes signalFlow {
+      from { stroke-dashoffset: 374; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes nodePulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @keyframes statusBlink {
+      0%, 100% { opacity: 0.5; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <!-- Main container & subtle geometric grid -->
+  <rect x="0.75" y="0.75" width="998.5" height="238.5" rx="16" fill="url(#bgLight)" stroke="#D8E3EE" stroke-width="1.2"/>
+  <rect x="1.5" y="1.5" width="997" height="237" rx="15" fill="url(#gridLight)"/>
+
+  <!-- Ambient radial glow behind cyber exploration hub -->
+  <circle cx="835" cy="112" r="175" fill="url(#hubGlowLight)"/>
+
+  <!-- Subtle corner HUD brackets -->
+  <g fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-opacity="0.55" stroke-linecap="round">
+    <path d="M 16 26 L 16 16 L 26 16"/>
+    <path d="M 974 16 L 984 16 L 984 26"/>
+    <path d="M 16 214 L 16 224 L 26 224"/>
+    <path d="M 974 224 L 984 224 L 984 214"/>
   </g>
 
+  <!-- Right Cyber-Robotics Exploration Radar & Signal Manifold -->
+  <g fill="none">
+    <!-- Subtle crosshair guides -->
+    <line x1="735" y1="112" x2="935" y2="112" stroke="#94A3B8" stroke-width="0.75" stroke-dasharray="3 5" stroke-opacity="0.45"/>
+    <line x1="835" y1="18" x2="835" y2="202" stroke="#94A3B8" stroke-width="0.75" stroke-dasharray="3 5" stroke-opacity="0.45"/>
+
+    <!-- Expanding radar pulse ring -->
+    <circle cx="835" cy="112" r="36" stroke="#0284C7" stroke-width="1.4" class="radar-pulse"/>
+
+    <!-- Rotating outer orbit -->
+    <g class="spin-cw">
+      <circle cx="835" cy="112" r="82" stroke="#64748B" stroke-width="1" stroke-dasharray="4 7" stroke-opacity="0.38"/>
+      <path d="M 835 30 A 82 82 0 0 1 910 80" stroke="#0284C7" stroke-width="2" stroke-linecap="round" stroke-opacity="0.65"/>
+      <path d="M 835 194 A 82 82 0 0 1 760 144" stroke="#7C3AED" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.5"/>
+    </g>
+
+    <!-- Counter-rotating middle orbit -->
+    <g class="spin-ccw">
+      <circle cx="835" cy="112" r="58" stroke="#0EA5E9" stroke-width="1" stroke-dasharray="14 10 4 10" stroke-opacity="0.45"/>
+      <circle cx="893" cy="112" r="3" fill="#0284C7" fill-opacity="0.8"/>
+      <circle cx="777" cy="112" r="2.5" fill="#7C3AED" fill-opacity="0.7"/>
+    </g>
+
+    <!-- Inner core ring -->
+    <circle cx="835" cy="112" r="32" stroke="#0D9488" stroke-width="1.1" stroke-opacity="0.45"/>
+
+    <!-- Secondary reward manifold contour -->
+    <path d="M 678 212 C 736 178, 782 166, 835 140 C 884 116, 922 96, 968 74" stroke="#0D9488" stroke-width="1.1" stroke-opacity="0.22" stroke-dasharray="4 4"/>
+
+    <!-- Primary glowing signal trajectory (base + animated flow) -->
+    <path d="M 664 194 C 722 176, 768 150, 835 112 C 882 85, 918 66, 962 44" stroke="url(#signalGradLight)" stroke-width="1.8" stroke-opacity="0.28" stroke-linecap="round"/>
+    <path d="M 664 194 C 722 176, 768 150, 835 112 C 882 85, 918 66, 962 44" stroke="url(#signalGradLight)" stroke-width="2.6" stroke-linecap="round" filter="url(#softGlowLight)" class="signal-flow"/>
+
+    <!-- Proximal exploration vectors from hub -->
+    <line x1="835" y1="112" x2="778" y2="74" stroke="#0284C7" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="2 3"/>
+    <line x1="835" y1="112" x2="886" y2="83" stroke="#0D9488" stroke-width="1.1" stroke-opacity="0.55"/>
+    <line x1="835" y1="112" x2="882" y2="152" stroke="#7C3AED" stroke-width="1" stroke-opacity="0.42" stroke-dasharray="2 3"/>
+    <line x1="835" y1="112" x2="786" y2="148" stroke="#0284C7" stroke-width="1" stroke-opacity="0.42" stroke-dasharray="2 3"/>
+  </g>
+
+  <!-- Pulsing exploration nodes -->
+  <g>
+    <circle cx="835" cy="112" r="10" fill="#0EA5E9" fill-opacity="0.16"/>
+    <circle cx="835" cy="112" r="5" fill="#0284C7"/>
+    <circle cx="835" cy="112" r="2" fill="#FFFFFF"/>
+
+    <circle cx="778" cy="74" r="4" fill="#0284C7" class="node-pulse-a"/>
+    <circle cx="886" cy="83" r="4.5" fill="#0D9488" class="node-pulse-b"/>
+    <circle cx="882" cy="152" r="3.8" fill="#7C3AED" class="node-pulse-c"/>
+    <circle cx="786" cy="148" r="3.5" fill="#0EA5E9" class="node-pulse-b"/>
+    <circle cx="962" cy="44" r="3.5" fill="#0D9488" class="node-pulse-a"/>
+  </g>
+
+  <!-- Subtle right-bottom micro telemetry -->
+  <text x="966" y="218" text-anchor="end" class="mono" font-size="9.5" font-weight="500" fill="#64748B" letter-spacing="0.9">POLICY EXPLORATION · VMF ALIGNMENT</text>
+
   <!-- Left vertical accent bar -->
-  <rect x="44" y="42" width="4" height="126" rx="2" fill="url(#accentLight)"/>
+  <rect x="36" y="42" width="4" height="156" rx="2" fill="url(#accentBarLight)"/>
 
-  <!-- Typography -->
-  <text x="66" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#0F172A" letter-spacing="-0.6">Yiwen Zhu<tspan dx="12" font-size="21" font-weight="400" fill="#64748B" letter-spacing="0">(Evan)</tspan></text>
+  <!-- Eyebrow status indicator -->
+  <circle cx="62" cy="52" r="3.5" fill="#0D9488" class="status-blink"/>
+  <text x="74" y="56" class="mono" font-size="10.5" font-weight="600" fill="#0369A1" letter-spacing="1.4">REINFORCEMENT LEARNING &amp; AI RESEARCH</text>
 
-  <text x="66" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E3A5F" letter-spacing="0.2">Reinforcement Learning &amp; AI Researcher</text>
+  <!-- Primary Identity Typography -->
+  <text x="56" y="102" class="sans" font-size="38" font-weight="700" fill="#0F172A" letter-spacing="-0.8">Yiwen Zhu <tspan font-size="24" font-weight="400" fill="#64748B" letter-spacing="0">(Evan)</tspan></text>
 
-  <text x="66" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#475569">Ph.D., Zhejiang University (ZJU)  ·  Former Visiting Ph.D., Nanyang Technological University (NTU)</text>
+  <!-- Subtitle (exact requested wording) -->
+  <text x="56" y="135" class="sans" font-size="14" font-weight="500" fill="#334155" letter-spacing="0.1">Reinforcement Learning · Preference-Based RL / RLHF · Embodied Decision-Making</text>
 
-  <!-- Subtle keyword pills -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500">
-    <rect x="66" y="158" width="136" height="22" rx="11" fill="#E2E8F0" fill-opacity="0.75"/>
-    <text x="134" y="172.5" text-anchor="middle" fill="#1E293B">Preference-Based RL</text>
+  <!-- Clean horizontal separator -->
+  <line x1="56" y1="153" x2="632" y2="153" stroke="url(#dividerLight)" stroke-width="1"/>
 
-    <rect x="210" y="158" width="114" height="22" rx="11" fill="#E2E8F0" fill-opacity="0.75"/>
-    <text x="267" y="172.5" text-anchor="middle" fill="#1E293B">Reward Modeling</text>
+  <!-- Venue & Focus Pills -->
+  <g class="mono" font-size="11" font-weight="600">
+    <!-- NeurIPS 2025 pill -->
+    <rect x="56" y="169" width="124" height="28" rx="14" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="1"/>
+    <circle cx="72" cy="183" r="3.2" fill="#0284C7"/>
+    <text x="83" y="187" fill="#0C4A6E">NeurIPS 2025</text>
 
-    <rect x="332" y="158" width="134" height="22" rx="11" fill="#E2E8F0" fill-opacity="0.75"/>
-    <text x="399" y="172.5" text-anchor="middle" fill="#1E293B">Policy Optimization</text>
+    <!-- IJCAI 2024 pill -->
+    <rect x="190" y="169" width="110" height="28" rx="14" fill="#EDE9FE" stroke="#C4B5FD" stroke-width="1"/>
+    <circle cx="206" cy="183" r="3.2" fill="#7C3AED"/>
+    <text x="217" y="187" fill="#4C1D95">IJCAI 2024</text>
 
-    <rect x="474" y="158" width="102" height="22" rx="11" fill="#CCFBF1" fill-opacity="0.85"/>
-    <text x="525" y="172.5" text-anchor="middle" fill="#115E59">NeurIPS · IJCAI</text>
+    <!-- Focus pill 1 -->
+    <rect x="310" y="169" width="164" height="28" rx="14" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="392" y="187" text-anchor="middle" fill="#1E293B" font-weight="500">PPE · Reward Modeling</text>
+
+    <!-- Focus pill 2 -->
+    <rect x="484" y="169" width="150" height="28" rx="14" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1"/>
+    <text x="559" y="187" text-anchor="middle" fill="#115E59" font-weight="500">vMFER · Policy Opt.</text>
   </g>
 </svg>
